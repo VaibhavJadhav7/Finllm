@@ -1,0 +1,10 @@
+{
+  "appId": "com.finllm.india",
+  "appName": "FinLLM-India",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true
+  }
+}
